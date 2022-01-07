@@ -1,0 +1,1 @@
+You can easily customize the look of this UI through the theme.css where you can add custom values but mainly change the premade ones.
