@@ -17,6 +17,11 @@ TriggerEvent("zerio-context:sendMenu", {
     {
         header = "Test"
     },
+    -- A HEADER AND DESCRIPTION, NOT CLICKABLE SINCE IT LACKS "PARAMS"
+    {
+        header = "Test",
+        txt = "Test 2"
+    },
     -- A CLICKABLE BUTTON
     {
         header ="Test",
