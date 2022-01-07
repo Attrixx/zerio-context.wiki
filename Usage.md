@@ -11,7 +11,7 @@ Both events and callbacks can use the value "args" which gets passed through bot
 The header is the header and txt is the "description" and is not needed.
 
 EXAMPLE:
-`
+```lua
 TriggerEvent("zerio-context:sendMenu", {
     -- A HEADER
     {
@@ -31,4 +31,4 @@ TriggerEvent("zerio-context:sendMenu", {
         }
     }
 })
-`
+```
